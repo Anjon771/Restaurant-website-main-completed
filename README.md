@@ -1,54 +1,20 @@
-# 🍽️ Urban Bites
+# Turn Once
 
-**Urban Bites** is a sleek, modern, and fully responsive restaurant website designed to give visitors a flavorful digital experience. Crafted using **HTML, CSS, SCSS, JavaScript, and Bootstrap**, this website is ideal for restaurants looking to create a strong and elegant online presence.
+A grill restaurant website where a steak goes from rare to well done as you scroll It works on phones and computers.
 
----
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-## 🌟 Key Sections
+## Run it
 
-- 🔥 **Most Popular Items** – Showcasing the best-loved dishes  
-- 👨‍🍳 **Our Master Chefs** – Meet the culinary experts behind the meals  
-- 💬 **Our Clients Say!!!** – Real feedback from happy customers  
-- 🔄 **Animated Image** – Smooth, circular motion image for a dynamic look  
+Open `index.html` in a browser. There is nothing to install.
 
----
+## Change it
 
-## ✅ Features
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-- 👨‍🍳 **Master Chefs** – Talented professionals with years of experience  
-- 🍽️ **Quality Food** – Fresh, flavorful, and visually appealing dishes  
-- 🛒 **Online Order** – User-friendly ordering system  
-- 🕒 **24/7 Service** – Always available to serve you  
-- 📱 **Fully Responsive** – Perfectly adapts to all screen sizes  
+This is a demo. Orders are not sent anywhere.
 
----
+## Source
 
-## 🛠️ Built With
-
-- HTML5  
-- CSS3  
-- **SCSS (Sassy CSS)**  
-- Bootstrap 5  
-- JavaScript  
-
----
-
-## 🎯 Ideal For
-
-This project is perfect for:
-
-- Restaurants  
-- Cafés  
-- Food chains  
-- Personal portfolios focused on frontend design  
-
----
-
-## 🙏 Thank You
-
-Thank you for visiting **Urban Bites**! 🍕🌮  
-We hope this project inspires your creative journey and helps you build elegant food-related websites.  
-**Happy Coding! 💻❤️**
-
----
-
+Urban Bites by Hamza Shabbir The page, styles and scripts were rewritten; the images come from the original.
